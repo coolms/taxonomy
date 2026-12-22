@@ -49,7 +49,7 @@ class ProductCategory extends TaxonomyNode
 `CoolMS\Entity\Doctrine\Event\DiscriminatorValueSubscriber` reads that attribute
 at `loadClassMetadata` and adds the child to the root's map.
 
-⚠️ **Do not add your class to this package's discriminator map.** It reads as an
+**Warning: do not add your class to this package's discriminator map.** It reads as an
 obviously incomplete map and completing it is the edit that breaks the package:
 a published package cannot name a class from your application, and any consumer
 installing it without your code fatals on the map. The parent is not supposed to
